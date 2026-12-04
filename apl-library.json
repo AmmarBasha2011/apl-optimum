@@ -1,0 +1,20 @@
+{
+  "name": "optimum",
+  "package": "optimum",
+  "version": "1.0.0",
+  "title": "مكتبة optimum — مكتبة optimum للغة APL للغة APL",
+  "description": "مكتبة optimum للغة APL. كلمات عربية للغة APL تلف حزمة optimum.",
+  "entry": "optimum_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "optimum"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "optimum"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-optimum"
+}
