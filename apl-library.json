@@ -3,7 +3,7 @@
  "package": "optimum",
  "version": "1.0.0",
  "title": "مكتبة optimum للغة APL",
- "description": "مكتبة optimum للغة APL. كلمات عربية للغة APL تلف حزمة optimum.",
+ "description": "تسريع نماذج Transformers على أجهزة متعددة بأسماء عربية: خطوط المعالجة والتكميم.",
  "entry": "optimum_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
